@@ -1,0 +1,6 @@
+regiao,chuva_mm,temperatura,risco_enchente
+Norte,120,32,alto
+Nordeste,40,36,medio
+Centro-Oeste,60,34,medio
+Sudeste,80,28,medio
+Sul,100,22,alto
